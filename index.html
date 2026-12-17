@@ -3,76 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Барбершоп «Царъ» — прототип</title>
+    <title>Барбершоп «Царъ» — мужские стрижки и борода в Краснодаре</title>
     <style>
-        body { font-family: Inter, sans-serif; margin: 0; line-height: 1.6; color: #222; }
+        body { font-family: Inter, Arial, sans-serif; margin: 0; line-height: 1.6; color: #222; background: #fff; }
         .section { padding: 60px 20px; max-width: 1000px; margin: 0 auto; }
-        .hero { background: #f5f0ea; text-align: center; }
-        h1, h2 { margin-bottom: 16px; }
+        .hero { background: #f5f0ea; text-align: center; max-width: 100%; }
+        .hero-inner { max-width: 1000px; margin: 0 auto; }
+        h1, h2, h3 { margin-bottom: 16px; }
         .btn { display: inline-block; padding: 12px 24px; background: #8b5a2b; color: #fff; text-decoration: none; border-radius: 6px; margin: 8px; }
         .btn-outline { background: transparent; border: 2px solid #8b5a2b; color: #8b5a2b; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
         .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; }
-        .placeholder { background: #e0e0e0; height: 150px; display: flex; align-items: center; justify-content: center; color: #888; }
+        .placeholder { background: #e8e0d6; height: 180px; display: flex; align-items: center; justify-content: center; color: #6b5b4b; border-radius: 8px; font-size: 14px; text-align: center; padding: 10px; }
         footer { text-align: center; padding: 40px; background: #222; color: #fff; }
+        footer a { color: #fff; }
+        .badge { display: inline-block; background: #8b5a2b; color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 14px; margin-bottom: 10px; }
+        .review { border-left: 3px solid #8b5a2b; padding-left: 16px; margin-bottom: 20px; font-style: italic; }
+        .review-author { font-style: normal; font-weight: bold; margin-top: 8px; }
+        ul { padding-left: 20px; }
     </style>
 </head>
 <body>
 
 <section class="section hero">
-    <h1>Стрижка, которая совпадает с тем, что ты просил</h1>
-    <p>Барбершоп «Царъ» — обсуди запрос с мастером до процедуры, а не после.</p>
-    <a href="#" class="btn">Записаться</a>
-    <a href="#" class="btn btn-outline">Написать в сообщество</a>
+    <div class="hero-inner">
+        <span class="badge">Сеть мужских парикмахерских</span>
+        <h1>Стрижка, которая совпадает с тем, что ты просил</h1>
+        <p>Барбершоп «Царъ» — обсуди запрос с мастером до процедуры, а не после. Краснодар, мкр. Любимово, 5.</p>
+        <a href="https://vk.com/tsardn" target="_blank" class="btn">Записаться</a>
+        <a href="https://vk.com/tsardn" target="_blank" class="btn btn-outline">Написать в сообщество</a>
+    </div>
 </section>
 
 <section class="section">
     <h2>Бывает, объясняешь-объясняешь, а на выходе — не то</h2>
-    <p>В «Царъ» можно сначала обсудить, что для тебя важно: длина, форма, как ты укладываешь волосы. А потом уже садиться в кресло.</p>
+    <p>Знакомая ситуация: садишься в кресло, показываешь фото, говоришь «вот так», а через 40 минут смотришь в зеркало и понимаешь — это не то. Или вроде нормально, но через пару дней форма «плывёт», и укладка занимает больше времени, чем хотелось бы.</p>
+    <p>В «Царъ» мы решаем это до начала работы: мастер задаёт вопросы, уточняет длину, форму, как ты обычно укладываешь волосы, и только потом берётся за инструмент. Если сомневаешься — подскажет, что подойдёт под тип лица и образ жизни.</p>
 </section>
 
 <section class="section">
     <h2>Что можно сделать за один визит</h2>
     <div class="grid">
-        <div class="card"><h3>Мужская стрижка</h3><p>Обсуждаем форму и длину до начала.</p></div>
-        <div class="card"><h3>Борода и усы</h3><p>Моделирование под твой тип лица.</p></div>
-        <div class="card"><h3>Бритьё опасной бритвой</h3><p>Комплексное бритьё.</p></div>
-        <div class="card"><h3>Камуфляж седины</h3><p>Если нужно убрать седину.</p></div>
-        <div class="card"><h3>Уход за кожей лица</h3><p>Уход после процедуры.</p></div>
+        <div class="card">
+            <h3>Мужская стрижка</h3>
+            <p>Подбираем форму под твой запрос: длина, переходы, текстура. Обсуждаем до процедуры, чтобы результат совпал с ожиданием.</p>
+        </div>
+        <div class="card">
+            <h3>Оформление бороды</h3>
+            <p>Моделирование формы, работа опасной бритвой, уход. Борода выглядит ухоженно и держит форму дольше.</p>
+        </div>
+        <div class="card">
+            <h3>Царское бритьё</h3>
+            <p>Комплексное бритьё опасной бритвой с подготовкой кожи и уходом после. Гладкость и ощущение свежести.</p>
+        </div>
+        <div class="card">
+            <h3>Камуфлирование седины</h3>
+            <p>Аккуратно убираем седину без эффекта «покрашено». Естественный цвет и вид.</p>
+        </div>
+        <div class="card">
+            <h3>Уход за кожей лица</h3>
+            <p>Чистка, тонизирование, маска. Кожа выглядит свежее, а уход занимает меньше времени.</p>
+        </div>
+        <div class="card">
+            <h3>Детская стрижка</h3>
+            <p>Спокойно, без спешки и лишнего стресса. Ребёнок выходит с аккуратной стрижкой, родители — с спокойствием.</p>
+        </div>
     </div>
+</section>
+
+<section class="section">
+    <h2>Почему выбирают «Царъ»</h2>
+    <ul>
+        <li><strong>Обсуждение до процедуры.</strong> Мастер уточняет запрос и предлагает решение, а не просто «стрижёт как обычно».</li>
+        <li><strong>Опыт и команда.</strong> 25+ профессионалов, 10 лет на рынке, 15 000+ довольных клиентов.</li>
+        <li><strong>Мужская атмосфера без пафоса.</strong> Комфортно, по делу, без лишнего.</li>
+        <li><strong>Уход и рекомендации.</strong> После процедуры мастер подсказывает, как поддерживать результат дома.</li>
+        <li><strong>Система скидок.</strong> «Царская наклейка» (−20%), «Фишка» (−15%), «Отец и сын» (−10%), «Приведи друга» (−10%).</li>
+    </ul>
 </section>
 
 <section class="section">
     <h2>Как проходит визит</h2>
     <ol>
-        <li>Обсуждаем запрос: что нравится, что не нравится, как укладываешь.</li>
-        <li>Мастер делает процедуру.</li>
-        <li>Даёт рекомендации по уходу, чтобы результат держался дольше.</li>
+        <li>Записываешься через сообщество или по телефону.</li>
+        <li>Мастер уточняет запрос: длина, форма, укладка, пожелания.</li>
+        <li>Процедура — аккуратно и по делу.</li>
+        <li>Рекомендации по уходу, чтобы результат держался дольше.</li>
     </ol>
 </section>
 
 <section class="section">
-    <h2>Комфортная атмосфера без лишнего пафоса</h2>
-    <p>Приходишь со своим запросом — уходишь с видом, который подходит. Без «шаблонных» стрижек.</p>
-    <a href="#" class="btn">Записаться</a>
+    <h2>Наши работы</h2>
+    <div class="grid">
+        <div class="placeholder">Фото работы мастера №1<br>(замените на реальное фото)</div>
+        <div class="placeholder">Фото работы мастера №2<br>(замените на реальное фото)</div>
+        <div class="placeholder">Фото работы мастера №3<br>(замените на реальное фото)</div>
+    </div>
+    <p style="margin-top:16px;">Больше работ — в сообществе ВКонтакте.</p>
+    <a href="https://vk.com/tsardn" target="_blank" class="btn btn-outline">Смотреть работы</a>
 </section>
 
 <section class="section">
-    <h2>Отзывы</h2>
-    <p>Реальные отзывы можно посмотреть в сообществе «Царъ» ВКонтакте.</p>
-    <a href="#" class="btn btn-outline">Читать отзывы</a>
+    <h2>Отзывы клиентов</h2>
+    <div class="review">
+        <p>«Мастер проявил профессионализм и внимательное отношение к моим пожеланиям. Стрижка получилась именно такой, какой я её себе представлял. Спасибо за отличную работу!»</p>
+        <p class="review-author">— Марк, Краснодар</p>
+    </div>
+    <div class="review">
+        <p>«Уже несколько лет стригусь в этом барбершопе, всегда получаю отличный результат. Здесь работают настоящие профессионалы.»</p>
+        <p class="review-author">— Карен, Москва (отзыв о сети)</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Цены и запись</h2>
+    <p>Стоимость зависит от услуги и категории мастера. Актуальные цены уточняйте в сообществе или по телефону.</p>
+    <ul>
+        <li>Мужская стрижка — от 1500 ₽</li>
+        <li>Оформление бороды — от 1000 ₽</li>
+        <li>Царское бритьё — от 1300 ₽</li>
+        <li>Камуфлирование седины — уточняйте</li>
+        <li>Уход за кожей лица — уточняйте</li>
+    </ul>
+    <p><strong>Адрес:</strong> Краснодар, мкр. Любимово, 5.<br>
+    <strong>График:</strong> ежедневно 10:00–22:00.<br>
+    <strong>Телефон:</strong> +7 (918) 070-11-70.</p>
+    <a href="https://vk.com/tsardn" target="_blank" class="btn">Записаться</a>
+    <a href="tel:+79180701170" class="btn btn-outline">Позвонить</a>
 </section>
 
 <section class="section hero">
-    <h2>Напиши, какая услуга нужна и когда удобно прийти</h2>
-    <p>Записаться можно через сообщество.</p>
-    <a href="#" class="btn">Написать в сообщество</a>
+    <div class="hero-inner">
+        <h2>Напиши, какая услуга нужна и когда удобно прийти</h2>
+        <p>Записаться можно через сообщество или по телефону.</p>
+        <a href="https://vk.com/tsardn" target="_blank" class="btn">Написать в сообщество</a>
+    </div>
 </section>
 
 <footer>
-    <p>Барбершоп «Царъ» · VK: vk.com/tsardn</p>
+    <p>Барбершоп «Царъ» · Краснодар, мкр. Любимово, 5 · VK: <a href="https://vk.com/tsardn" target="_blank">vk.com/tsardn</a></p>
 </footer>
 
 </body>
 </html>
-
